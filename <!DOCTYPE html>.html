@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Join the BahubaliScript Discord community.">
+  <title>BahubaliScript | Discord Community</title>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #10131c;
+      --surface: #191e2b;
+      --text: #f4f6fb;
+      --muted: #b5bed0;
+      --accent: #8b7cff;
+      --accent-hover: #a398ff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: min(1080px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 22px 0;
+      border-bottom: 1px solid #ffffff14;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      text-decoration: none;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 22px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    nav ul a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    nav ul a:hover {
+      color: var(--text);
+    }
+
+    .hero {
+      padding: 100px 0 90px;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at 50% 0%, #8b7cff30, transparent 65%);
+    }
+
+    .eyebrow {
+      color: var(--accent-hover);
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+    }
+
+    h1 {
+      max-width: 800px;
+      margin: 14px auto;
+      font-size: clamp(2.5rem, 7vw, 5rem);
+      line-height: 1.05;
+    }
+
+    .hero p {
+      max-width: 620px;
+      margin: 18px auto 30px;
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: white;
+      font-weight: 750;
+      text-decoration: none;
+      transition: background 160ms ease, transform 160ms ease;
+    }
+
+    .button:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    section {
+      padding: 66px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 28px;
+      text-align: center;
+    }
+
+    .section-heading h2 {
+      margin: 0 0 8px;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+    }
+
+    .section-heading p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      padding: 24px;
+      border: 1px solid #ffffff12;
+      border-radius: 16px;
+      background: var(--surface);
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .join {
+      margin: 20px auto 70px;
+      padding: 44px 24px;
+      border: 1px solid #ffffff14;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #201c3a, #191e2b);
+      text-align: center;
+    }
+
+    .join p {
+      color: var(--muted);
+    }
+
+    footer {
+      padding: 24px 0;
+      border-top: 1px solid #ffffff14;
+      color: var(--muted);
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 700px) {
+      nav {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      nav ul {
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+
+      .hero {
+        padding: 72px 0;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav class="container" aria-label="Main navigation">
+      <a class="brand" href="#">BahubaliScript</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a href="#join">Join us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">The community Discord</span>
+        <h1>Find your people. Join the conversation.</h1>
+        <p>
+          Welcome to BahubaliScript—a place to chat, share ideas, and connect
+          with the community.
+        </p>
+        <a class="button" href="https://discord.gg/YOUR_INVITE_CODE">
+          Join the Discord
+        </a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-heading">
+          <h2>What’s inside?</h2>
+          <p>A few reasons to make yourself at home.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <h3>💬 Good conversations</h3>
+            <p>Meet members and join chats about the things you enjoy.</p>
+          </article>
+
+          <article class="card">
+            <h3>✨ Share your work</h3>
+            <p>Show the community what you’re making and exchange ideas.</p>
+          </article>
+
+          <article class="card">
+            <h3>🤝 A welcoming space</h3>
+            <p>Be respectful, follow the server rules, and help everyone feel welcome.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="community">
+      <div class="container">
+        <div class="join">
+          <h2>Come say hello</h2>
+          <p>Join the server and introduce yourself to the community.</p>
+          <a class="button" href="https://discord.gg/YOUR_INVITE_CODE">
+            Join BahubaliScript
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="join">
+    <div class="container">
+      <p>© 2025 BahubaliScript. Be kind to one another.</p>
+    </div>
+  </footer>
+</body>
